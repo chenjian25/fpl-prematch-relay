@@ -1,5 +1,19 @@
 {
-  "schema": "fpl-prematch-relay/1",
-  "updated_utc": "",
-  "snapshots": []
+  "schema": "fpl-prematch-relay/2",
+  "updated_utc": "2026-11-30T12:31:00Z",
+  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
+  "snapshots": [
+    {
+      "utc": "2026-11-30T12:30:54Z",
+      "url": "https://aka.doubaocdn.com/s/O5coCaprvX",
+      "sha256": "02a707a8aac78f10684354b013b055f5c59f82354bbb398498aecb6d00b06767",
+      "bytes": 178667,
+      "elements": 675,
+      "fixtures": [
+        {"fixture_id": 125, "home": "Coventry City", "away": "Ipswich Town", "ko_utc": "2026-12-01T20:00:00Z"}
+      ],
+      "active": false,
+      "purpose": "通道端到端验证（抓取时刻距开赛 31.5 小时，不在赛前 45–90 分窗口，故不激活）"
+    }
+  ]
 }
