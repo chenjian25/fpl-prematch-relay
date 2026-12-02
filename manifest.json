@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-02T18:12:43Z",
+  "updated_utc": "2026-12-02T19:08:18Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -57,6 +57,49 @@
       ],
       "active": true,
       "purpose": "赛前窗口代抓（距开赛 78.3 分，落在 45–110 分窗口内）"
+    },
+    {
+      "utc": "2026-12-02T19:08:00Z",
+      "url": "https://aka.doubaocdn.com/s/Va9f5PRb3B",
+      "sha256": "aeef8132272c0a496501d41e97585ae4daec9ec7bffa9875bd1cce8e1052cb0a",
+      "bytes": 176609,
+      "elements": 675,
+      "fixtures": [
+        {
+          "fixture_id": 121,
+          "home": "Aston Villa",
+          "away": "Everton",
+          "ko_utc": "2026-12-02T20:15:00Z",
+          "ko_bj": "2026-12-03 04:15",
+          "m2k": 67.0
+        },
+        {
+          "fixture_id": 122,
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "ko_utc": "2026-12-02T20:15:00Z",
+          "ko_bj": "2026-12-03 04:15",
+          "m2k": 67.0
+        },
+        {
+          "fixture_id": 123,
+          "home": "Brentford",
+          "away": "Arsenal",
+          "ko_utc": "2026-12-02T20:15:00Z",
+          "ko_bj": "2026-12-03 04:15",
+          "m2k": 67.0
+        },
+        {
+          "fixture_id": 129,
+          "home": "Newcastle",
+          "away": "Man Utd",
+          "ko_utc": "2026-12-02T20:15:00Z",
+          "ko_bj": "2026-12-03 04:15",
+          "m2k": 67.0
+        }
+      ],
+      "active": true,
+      "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）"
     }
   ]
 }
