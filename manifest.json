@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-02T19:08:18Z",
+  "updated_utc": "2026-12-03T19:10:25Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -100,6 +100,25 @@
       ],
       "active": true,
       "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）"
+    },
+    {
+      "utc": "2026-12-03T19:10:25Z",
+      "url": "https://aka.doubaocdn.com/s/PWdDkxYLlE",
+      "sha256": "15ae3f5f4085d5886fbc4b8d6610213a6a3cd54159e7a009f42f9ba0c8b219b9",
+      "bytes": 179660,
+      "elements": 677,
+      "fixtures": [
+        {
+          "fixture_id": 130,
+          "home": "Spurs",
+          "away": "Fulham",
+          "ko_utc": "2026-12-03T20:00:00Z",
+          "ko_bj": "2026-12-04 04:00",
+          "m2k": 49.6
+        }
+      ],
+      "active": true,
+      "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）"
     }
   ]
 }
