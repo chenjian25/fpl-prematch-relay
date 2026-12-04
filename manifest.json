@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-03T19:10:25Z",
+  "updated_utc": "2026-12-04T05:05:00Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -55,8 +55,10 @@
           "m2k": 78.3
         }
       ],
-      "active": true,
-      "purpose": "赛前窗口代抓（距开赛 78.3 分，落在 45–110 分窗口内）"
+      "active": false,
+      "purpose": "赛前窗口代抓（距开赛 78.3 分，落在 45–110 分窗口内）",
+      "retired_utc": "2026-12-04T05:05:00Z",
+      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
     },
     {
       "utc": "2026-12-02T19:08:00Z",
@@ -98,8 +100,10 @@
           "m2k": 67.0
         }
       ],
-      "active": true,
-      "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）"
+      "active": false,
+      "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）",
+      "retired_utc": "2026-12-04T05:05:00Z",
+      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
     },
     {
       "utc": "2026-12-03T19:10:25Z",
@@ -117,8 +121,10 @@
           "m2k": 49.6
         }
       ],
-      "active": true,
-      "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）"
+      "active": false,
+      "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）",
+      "retired_utc": "2026-12-04T05:05:00Z",
+      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
     }
   ]
 }
