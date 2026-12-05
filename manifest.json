@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-05T18:12:39Z",
+  "updated_utc": "2026-12-05T19:10:32Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -229,8 +229,29 @@
           "m2k": 108.0
         }
       ],
+      "active": false,
+      "purpose": "赛前窗口代抓（距开赛 108.0 分，落在 45–110 分窗口内，布伦特福德-曼城 04:00 北京）",
+      "retired_utc": "2026-12-05T19:10:32Z",
+      "retired_reason": "同一 fixture 133 Brentford-Man City 已有更临近开赛的新快照 2026-12-05T19:10:32Z（m2k 49.5），本条转留档（active=false），ingest 跳过；记录未删除"
+    },
+    {
+      "utc": "2026-12-05T19:10:32Z",
+      "url": "https://aka.doubaocdn.com/s/H7qBQQyjqu",
+      "sha256": "0d544ae74fdb1c11bde84823490e67c9376cb2b6f1b89a0daae99599dffdaf17",
+      "bytes": 180170,
+      "elements": 677,
+      "fixtures": [
+        {
+          "fixture_id": 133,
+          "home": "Brentford",
+          "away": "Man City",
+          "ko_utc": "2026-12-05T20:00:00Z",
+          "ko_bj": "2026-12-06 04:00",
+          "m2k": 49.5
+        }
+      ],
       "active": true,
-      "purpose": "赛前窗口代抓（距开赛 108.0 分，落在 45–110 分窗口内，布伦特福德-曼城 04:00 北京）"
+      "purpose": "赛前窗口代抓（距开赛 49.5 分，落在 45–110 分窗口内；布伦特福德-曼城 04:00 北京，本机夜间关机时段由云端代抓）"
     }
   ]
 }
