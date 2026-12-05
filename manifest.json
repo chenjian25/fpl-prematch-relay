@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-05T11:08:30Z",
+  "updated_utc": "2026-12-05T14:15:00Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -142,8 +142,53 @@
           "m2k": 82.8
         }
       ],
+      "active": false,
+      "purpose": "赛前窗口代抓（距开赛 82.8 分，落在 45–110 分窗口内，切尔西-利物浦 20:30 北京）",
+      "retired_utc": "2026-12-05T14:15:00Z",
+      "retired_reason": "场次 134 切尔西-利物浦已于 2026-12-05T12:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+    },
+    {
+      "utc": "2026-12-05T14:07:29Z",
+      "url": "https://aka.doubaocdn.com/s/0LEVmj52lU",
+      "sha256": "a66b607c7227dd3f108504ba3179ecd032a48bc75a45d07efcc2646f41d47807",
+      "bytes": 178010,
+      "elements": 677,
+      "fixtures": [
+        {
+          "fixture_id": 131,
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "ko_utc": "2026-12-05T15:00:00Z",
+          "ko_bj": "2026-12-05 23:00",
+          "m2k": 52.5
+        },
+        {
+          "fixture_id": 132,
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "ko_utc": "2026-12-05T15:00:00Z",
+          "ko_bj": "2026-12-05 23:00",
+          "m2k": 52.5
+        },
+        {
+          "fixture_id": 136,
+          "home": "Leeds",
+          "away": "Ipswich Town",
+          "ko_utc": "2026-12-05T15:00:00Z",
+          "ko_bj": "2026-12-05 23:00",
+          "m2k": 52.5
+        },
+        {
+          "fixture_id": 137,
+          "home": "Man Utd",
+          "away": "Coventry City",
+          "ko_utc": "2026-12-05T15:00:00Z",
+          "ko_bj": "2026-12-05 23:00",
+          "m2k": 52.5
+        }
+      ],
       "active": true,
-      "purpose": "赛前窗口代抓（距开赛 82.8 分，落在 45–110 分窗口内，切尔西-利物浦 20:30 北京）"
+      "purpose": "赛前窗口代抓（4 场均距开赛 52.5 分，落在 45–110 分窗口内，23:00 北京场次）"
     }
   ]
 }
