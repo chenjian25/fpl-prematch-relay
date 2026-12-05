@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-05T14:15:00Z",
+  "updated_utc": "2026-12-05T16:13:00Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -187,8 +187,29 @@
           "m2k": 52.5
         }
       ],
+      "active": false,
+      "purpose": "赛前窗口代抓（4 场均距开赛 52.5 分，落在 45–110 分窗口内，23:00 北京场次）",
+      "retired_utc": "2026-12-05T16:13:00Z",
+      "retired_reason": "fixture 131/132/136/137 均已于 2026-12-05T15:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+    },
+    {
+      "utc": "2026-12-05T16:11:01Z",
+      "url": "https://aka.doubaocdn.com/s/tqUjSSjN0D",
+      "sha256": "9086b7588f34a251973c34f736655ac600a277e8223397d6a84993c3454cb2aa",
+      "bytes": 178749,
+      "elements": 677,
+      "fixtures": [
+        {
+          "fixture_id": 139,
+          "home": "Nott'm Forest",
+          "away": "Brighton",
+          "ko_utc": "2026-12-05T17:30:00Z",
+          "ko_bj": "2026-12-06 01:30",
+          "m2k": 78.9
+        }
+      ],
       "active": true,
-      "purpose": "赛前窗口代抓（4 场均距开赛 52.5 分，落在 45–110 分窗口内，23:00 北京场次）"
+      "purpose": "赛前窗口代抓（距开赛 78.9 分，落在 45–110 分窗口内，诺丁汉森林-布莱顿 01:30 北京）"
     }
   ]
 }
