@@ -1,6 +1,6 @@
 {
   "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-04T05:05:00Z",
+  "updated_utc": "2026-12-05T11:08:30Z",
   "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
   "snapshots": [
     {
@@ -125,6 +125,25 @@
       "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）",
       "retired_utc": "2026-12-04T05:05:00Z",
       "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+    },
+    {
+      "utc": "2026-12-05T11:07:13Z",
+      "url": "https://aka.doubaocdn.com/s/oisrRXHaKo",
+      "sha256": "d74034c9c0b4a7e9c7658fd6dcdc71d91a3358045c8a460431a9f81085f80daa",
+      "bytes": 181910,
+      "elements": 677,
+      "fixtures": [
+        {
+          "fixture_id": 134,
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "ko_utc": "2026-12-05T12:30:00Z",
+          "ko_bj": "2026-12-05 20:30",
+          "m2k": 82.8
+        }
+      ],
+      "active": true,
+      "purpose": "赛前窗口代抓（距开赛 82.8 分，落在 45–110 分窗口内，切尔西-利物浦 20:30 北京）"
     }
   ]
 }
