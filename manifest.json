@@ -1,257 +1,286 @@
 {
-  "schema": "fpl-prematch-relay/2",
-  "updated_utc": "2026-12-05T19:10:32Z",
-  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
-  "snapshots": [
+ "schema": "fpl-prematch-relay/2",
+ "updated_utc": "2026-12-06T13:08:30Z",
+ "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
+ "snapshots": [
+  {
+   "utc": "2026-11-30T12:30:54Z",
+   "url": "https://aka.doubaocdn.com/s/O5coCaprvX",
+   "sha256": "02a707a8aac78f10684354b013b055f5c59f82354bbb398498aecb6d00b06767",
+   "bytes": 178667,
+   "elements": 675,
+   "fixtures": [
     {
-      "utc": "2026-11-30T12:30:54Z",
-      "url": "https://aka.doubaocdn.com/s/O5coCaprvX",
-      "sha256": "02a707a8aac78f10684354b013b055f5c59f82354bbb398498aecb6d00b06767",
-      "bytes": 178667,
-      "elements": 675,
-      "fixtures": [
-        {
-          "fixture_id": 125,
-          "home": "Coventry City",
-          "away": "Ipswich Town",
-          "ko_utc": "2026-12-01T20:00:00Z"
-        }
-      ],
-      "active": false,
-      "purpose": "通道端到端验证（抓取时刻距开赛 31.5 小时，不在赛前 45–90 分窗口，故不激活）"
-    },
-    {
-      "utc": "2026-12-01T19:09:30Z",
-      "url": "https://aka.doubaocdn.com/s/BVWf3T9FV4",
-      "sha256": "dd3cbe418170470ff9e54a37a48039633fc53f793caac5ab7560d1d146bcd9da",
-      "bytes": 163459,
-      "elements": 675,
-      "fixtures": [
-        {
-          "fixture_id": 125,
-          "home": "Coventry City",
-          "away": "Ipswich Town",
-          "ko_utc": "2026-12-01T20:00:00Z",
-          "ko_bj": "2026-12-02 04:00",
-          "m2k": 50.5
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 50.5 分，落在 45–110 分窗口内）；该场已开赛，本轮转为留档，ingest 跳过"
-    },
-    {
-      "utc": "2026-12-02T18:11:42Z",
-      "url": "https://aka.doubaocdn.com/s/pAv4sqm8Dp",
-      "sha256": "35f05e22c3d8fb1f31234443b14093b3a59072e158d5b6fe371d602e24b53068",
-      "bytes": 176461,
-      "elements": 675,
-      "fixtures": [
-        {
-          "fixture_id": 124,
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "ko_utc": "2026-12-02T19:30:00Z",
-          "ko_bj": "2026-12-03 03:30",
-          "m2k": 78.3
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 78.3 分，落在 45–110 分窗口内）",
-      "retired_utc": "2026-12-04T05:05:00Z",
-      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-02T19:08:00Z",
-      "url": "https://aka.doubaocdn.com/s/Va9f5PRb3B",
-      "sha256": "aeef8132272c0a496501d41e97585ae4daec9ec7bffa9875bd1cce8e1052cb0a",
-      "bytes": 176609,
-      "elements": 675,
-      "fixtures": [
-        {
-          "fixture_id": 121,
-          "home": "Aston Villa",
-          "away": "Everton",
-          "ko_utc": "2026-12-02T20:15:00Z",
-          "ko_bj": "2026-12-03 04:15",
-          "m2k": 67.0
-        },
-        {
-          "fixture_id": 122,
-          "home": "Bournemouth",
-          "away": "Brighton",
-          "ko_utc": "2026-12-02T20:15:00Z",
-          "ko_bj": "2026-12-03 04:15",
-          "m2k": 67.0
-        },
-        {
-          "fixture_id": 123,
-          "home": "Brentford",
-          "away": "Arsenal",
-          "ko_utc": "2026-12-02T20:15:00Z",
-          "ko_bj": "2026-12-03 04:15",
-          "m2k": 67.0
-        },
-        {
-          "fixture_id": 129,
-          "home": "Newcastle",
-          "away": "Man Utd",
-          "ko_utc": "2026-12-02T20:15:00Z",
-          "ko_bj": "2026-12-03 04:15",
-          "m2k": 67.0
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）",
-      "retired_utc": "2026-12-04T05:05:00Z",
-      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-03T19:10:25Z",
-      "url": "https://aka.doubaocdn.com/s/PWdDkxYLlE",
-      "sha256": "15ae3f5f4085d5886fbc4b8d6610213a6a3cd54159e7a009f42f9ba0c8b219b9",
-      "bytes": 179660,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 130,
-          "home": "Spurs",
-          "away": "Fulham",
-          "ko_utc": "2026-12-03T20:00:00Z",
-          "ko_bj": "2026-12-04 04:00",
-          "m2k": 49.6
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）",
-      "retired_utc": "2026-12-04T05:05:00Z",
-      "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-05T11:07:13Z",
-      "url": "https://aka.doubaocdn.com/s/oisrRXHaKo",
-      "sha256": "d74034c9c0b4a7e9c7658fd6dcdc71d91a3358045c8a460431a9f81085f80daa",
-      "bytes": 181910,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 134,
-          "home": "Chelsea",
-          "away": "Liverpool",
-          "ko_utc": "2026-12-05T12:30:00Z",
-          "ko_bj": "2026-12-05 20:30",
-          "m2k": 82.8
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 82.8 分，落在 45–110 分窗口内，切尔西-利物浦 20:30 北京）",
-      "retired_utc": "2026-12-05T14:15:00Z",
-      "retired_reason": "场次 134 切尔西-利物浦已于 2026-12-05T12:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-05T14:07:29Z",
-      "url": "https://aka.doubaocdn.com/s/0LEVmj52lU",
-      "sha256": "a66b607c7227dd3f108504ba3179ecd032a48bc75a45d07efcc2646f41d47807",
-      "bytes": 178010,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 131,
-          "home": "Aston Villa",
-          "away": "Crystal Palace",
-          "ko_utc": "2026-12-05T15:00:00Z",
-          "ko_bj": "2026-12-05 23:00",
-          "m2k": 52.5
-        },
-        {
-          "fixture_id": 132,
-          "home": "Bournemouth",
-          "away": "Hull City",
-          "ko_utc": "2026-12-05T15:00:00Z",
-          "ko_bj": "2026-12-05 23:00",
-          "m2k": 52.5
-        },
-        {
-          "fixture_id": 136,
-          "home": "Leeds",
-          "away": "Ipswich Town",
-          "ko_utc": "2026-12-05T15:00:00Z",
-          "ko_bj": "2026-12-05 23:00",
-          "m2k": 52.5
-        },
-        {
-          "fixture_id": 137,
-          "home": "Man Utd",
-          "away": "Coventry City",
-          "ko_utc": "2026-12-05T15:00:00Z",
-          "ko_bj": "2026-12-05 23:00",
-          "m2k": 52.5
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（4 场均距开赛 52.5 分，落在 45–110 分窗口内，23:00 北京场次）",
-      "retired_utc": "2026-12-05T16:13:00Z",
-      "retired_reason": "fixture 131/132/136/137 均已于 2026-12-05T15:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-05T16:11:01Z",
-      "url": "https://aka.doubaocdn.com/s/tqUjSSjN0D",
-      "sha256": "9086b7588f34a251973c34f736655ac600a277e8223397d6a84993c3454cb2aa",
-      "bytes": 178749,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 139,
-          "home": "Nott'm Forest",
-          "away": "Brighton",
-          "ko_utc": "2026-12-05T17:30:00Z",
-          "ko_bj": "2026-12-06 01:30",
-          "m2k": 78.9
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 78.9 分，落在 45–110 分窗口内，诺丁汉森林-布莱顿 01:30 北京）",
-      "retired_utc": "2026-12-05T18:12:39Z",
-      "retired_reason": "fixture 139 Nott'm Forest-Brighton 已于 2026-12-05T17:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-05T18:12:01Z",
-      "url": "https://aka.doubaocdn.com/s/TUNeIIAGFw",
-      "sha256": "701471a9a242ebb069475ca655804bbe4e6869acf4165bb5a3fd5e7f0aa5a738",
-      "bytes": 179961,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 133,
-          "home": "Brentford",
-          "away": "Man City",
-          "ko_utc": "2026-12-05T20:00:00Z",
-          "ko_bj": "2026-12-06 04:00",
-          "m2k": 108.0
-        }
-      ],
-      "active": false,
-      "purpose": "赛前窗口代抓（距开赛 108.0 分，落在 45–110 分窗口内，布伦特福德-曼城 04:00 北京）",
-      "retired_utc": "2026-12-05T19:10:32Z",
-      "retired_reason": "同一 fixture 133 Brentford-Man City 已有更临近开赛的新快照 2026-12-05T19:10:32Z（m2k 49.5），本条转留档（active=false），ingest 跳过；记录未删除"
-    },
-    {
-      "utc": "2026-12-05T19:10:32Z",
-      "url": "https://aka.doubaocdn.com/s/H7qBQQyjqu",
-      "sha256": "0d544ae74fdb1c11bde84823490e67c9376cb2b6f1b89a0daae99599dffdaf17",
-      "bytes": 180170,
-      "elements": 677,
-      "fixtures": [
-        {
-          "fixture_id": 133,
-          "home": "Brentford",
-          "away": "Man City",
-          "ko_utc": "2026-12-05T20:00:00Z",
-          "ko_bj": "2026-12-06 04:00",
-          "m2k": 49.5
-        }
-      ],
-      "active": true,
-      "purpose": "赛前窗口代抓（距开赛 49.5 分，落在 45–110 分窗口内；布伦特福德-曼城 04:00 北京，本机夜间关机时段由云端代抓）"
+     "fixture_id": 125,
+     "home": "Coventry City",
+     "away": "Ipswich Town",
+     "ko_utc": "2026-12-01T20:00:00Z"
     }
-  ]
+   ],
+   "active": false,
+   "purpose": "通道端到端验证（抓取时刻距开赛 31.5 小时，不在赛前 45–90 分窗口，故不激活）"
+  },
+  {
+   "utc": "2026-12-01T19:09:30Z",
+   "url": "https://aka.doubaocdn.com/s/BVWf3T9FV4",
+   "sha256": "dd3cbe418170470ff9e54a37a48039633fc53f793caac5ab7560d1d146bcd9da",
+   "bytes": 163459,
+   "elements": 675,
+   "fixtures": [
+    {
+     "fixture_id": 125,
+     "home": "Coventry City",
+     "away": "Ipswich Town",
+     "ko_utc": "2026-12-01T20:00:00Z",
+     "ko_bj": "2026-12-02 04:00",
+     "m2k": 50.5
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 50.5 分，落在 45–110 分窗口内）；该场已开赛，本轮转为留档，ingest 跳过"
+  },
+  {
+   "utc": "2026-12-02T18:11:42Z",
+   "url": "https://aka.doubaocdn.com/s/pAv4sqm8Dp",
+   "sha256": "35f05e22c3d8fb1f31234443b14093b3a59072e158d5b6fe371d602e24b53068",
+   "bytes": 176461,
+   "elements": 675,
+   "fixtures": [
+    {
+     "fixture_id": 124,
+     "home": "Chelsea",
+     "away": "Crystal Palace",
+     "ko_utc": "2026-12-02T19:30:00Z",
+     "ko_bj": "2026-12-03 03:30",
+     "m2k": 78.3
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 78.3 分，落在 45–110 分窗口内）",
+   "retired_utc": "2026-12-04T05:05:00Z",
+   "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-02T19:08:00Z",
+   "url": "https://aka.doubaocdn.com/s/Va9f5PRb3B",
+   "sha256": "aeef8132272c0a496501d41e97585ae4daec9ec7bffa9875bd1cce8e1052cb0a",
+   "bytes": 176609,
+   "elements": 675,
+   "fixtures": [
+    {
+     "fixture_id": 121,
+     "home": "Aston Villa",
+     "away": "Everton",
+     "ko_utc": "2026-12-02T20:15:00Z",
+     "ko_bj": "2026-12-03 04:15",
+     "m2k": 67.0
+    },
+    {
+     "fixture_id": 122,
+     "home": "Bournemouth",
+     "away": "Brighton",
+     "ko_utc": "2026-12-02T20:15:00Z",
+     "ko_bj": "2026-12-03 04:15",
+     "m2k": 67.0
+    },
+    {
+     "fixture_id": 123,
+     "home": "Brentford",
+     "away": "Arsenal",
+     "ko_utc": "2026-12-02T20:15:00Z",
+     "ko_bj": "2026-12-03 04:15",
+     "m2k": 67.0
+    },
+    {
+     "fixture_id": 129,
+     "home": "Newcastle",
+     "away": "Man Utd",
+     "ko_utc": "2026-12-02T20:15:00Z",
+     "ko_bj": "2026-12-03 04:15",
+     "m2k": 67.0
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（4 场均距开赛 67.0 分，落在 45–110 分窗口内）",
+   "retired_utc": "2026-12-04T05:05:00Z",
+   "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-03T19:10:25Z",
+   "url": "https://aka.doubaocdn.com/s/PWdDkxYLlE",
+   "sha256": "15ae3f5f4085d5886fbc4b8d6610213a6a3cd54159e7a009f42f9ba0c8b219b9",
+   "bytes": 179660,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 130,
+     "home": "Spurs",
+     "away": "Fulham",
+     "ko_utc": "2026-12-03T20:00:00Z",
+     "ko_bj": "2026-12-04 04:00",
+     "m2k": 49.6
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 49.6 分，落在 45–110 分窗口内）",
+   "retired_utc": "2026-12-04T05:05:00Z",
+   "retired_reason": "全部场次已开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-05T11:07:13Z",
+   "url": "https://aka.doubaocdn.com/s/oisrRXHaKo",
+   "sha256": "d74034c9c0b4a7e9c7658fd6dcdc71d91a3358045c8a460431a9f81085f80daa",
+   "bytes": 181910,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 134,
+     "home": "Chelsea",
+     "away": "Liverpool",
+     "ko_utc": "2026-12-05T12:30:00Z",
+     "ko_bj": "2026-12-05 20:30",
+     "m2k": 82.8
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 82.8 分，落在 45–110 分窗口内，切尔西-利物浦 20:30 北京）",
+   "retired_utc": "2026-12-05T14:15:00Z",
+   "retired_reason": "场次 134 切尔西-利物浦已于 2026-12-05T12:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-05T14:07:29Z",
+   "url": "https://aka.doubaocdn.com/s/0LEVmj52lU",
+   "sha256": "a66b607c7227dd3f108504ba3179ecd032a48bc75a45d07efcc2646f41d47807",
+   "bytes": 178010,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 131,
+     "home": "Aston Villa",
+     "away": "Crystal Palace",
+     "ko_utc": "2026-12-05T15:00:00Z",
+     "ko_bj": "2026-12-05 23:00",
+     "m2k": 52.5
+    },
+    {
+     "fixture_id": 132,
+     "home": "Bournemouth",
+     "away": "Hull City",
+     "ko_utc": "2026-12-05T15:00:00Z",
+     "ko_bj": "2026-12-05 23:00",
+     "m2k": 52.5
+    },
+    {
+     "fixture_id": 136,
+     "home": "Leeds",
+     "away": "Ipswich Town",
+     "ko_utc": "2026-12-05T15:00:00Z",
+     "ko_bj": "2026-12-05 23:00",
+     "m2k": 52.5
+    },
+    {
+     "fixture_id": 137,
+     "home": "Man Utd",
+     "away": "Coventry City",
+     "ko_utc": "2026-12-05T15:00:00Z",
+     "ko_bj": "2026-12-05 23:00",
+     "m2k": 52.5
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（4 场均距开赛 52.5 分，落在 45–110 分窗口内，23:00 北京场次）",
+   "retired_utc": "2026-12-05T16:13:00Z",
+   "retired_reason": "fixture 131/132/136/137 均已于 2026-12-05T15:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-05T16:11:01Z",
+   "url": "https://aka.doubaocdn.com/s/tqUjSSjN0D",
+   "sha256": "9086b7588f34a251973c34f736655ac600a277e8223397d6a84993c3454cb2aa",
+   "bytes": 178749,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 139,
+     "home": "Nott'm Forest",
+     "away": "Brighton",
+     "ko_utc": "2026-12-05T17:30:00Z",
+     "ko_bj": "2026-12-06 01:30",
+     "m2k": 78.9
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 78.9 分，落在 45–110 分窗口内，诺丁汉森林-布莱顿 01:30 北京）",
+   "retired_utc": "2026-12-05T18:12:39Z",
+   "retired_reason": "fixture 139 Nott'm Forest-Brighton 已于 2026-12-05T17:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-05T18:12:01Z",
+   "url": "https://aka.doubaocdn.com/s/TUNeIIAGFw",
+   "sha256": "701471a9a242ebb069475ca655804bbe4e6869acf4165bb5a3fd5e7f0aa5a738",
+   "bytes": 179961,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 133,
+     "home": "Brentford",
+     "away": "Man City",
+     "ko_utc": "2026-12-05T20:00:00Z",
+     "ko_bj": "2026-12-06 04:00",
+     "m2k": 108.0
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 108.0 分，落在 45–110 分窗口内，布伦特福德-曼城 04:00 北京）",
+   "retired_utc": "2026-12-05T19:10:32Z",
+   "retired_reason": "同一 fixture 133 Brentford-Man City 已有更临近开赛的新快照 2026-12-05T19:10:32Z（m2k 49.5），本条转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-05T19:10:32Z",
+   "url": "https://aka.doubaocdn.com/s/H7qBQQyjqu",
+   "sha256": "0d544ae74fdb1c11bde84823490e67c9376cb2b6f1b89a0daae99599dffdaf17",
+   "bytes": 180170,
+   "elements": 677,
+   "fixtures": [
+    {
+     "fixture_id": 133,
+     "home": "Brentford",
+     "away": "Man City",
+     "ko_utc": "2026-12-05T20:00:00Z",
+     "ko_bj": "2026-12-06 04:00",
+     "m2k": 49.5
+    }
+   ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 49.5 分，落在 45–110 分窗口内；布伦特福德-曼城 04:00 北京，本机夜间关机时段由云端代抓）",
+   "retired_utc": "2026-12-06T13:08:30Z",
+   "retired_reason": "fixture 133 已于 2026-12-05T20:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-06T13:08:30Z",
+   "url": "https://aka.doubaocdn.com/s/vcX4kol4VS",
+   "sha256": "f24dc2123d06d157fd67d62f32dfe33d6c9735f8553c442383037b8cfd9d02ad",
+   "bytes": 180760,
+   "elements": 679,
+   "fixtures": [
+    {
+     "fixture_id": 135,
+     "home": "Everton",
+     "away": "Fulham",
+     "ko_utc": "2026-12-06T14:00:00Z",
+     "ko_bj": "2026-12-06 22:00",
+     "m2k": 51.6
+    },
+    {
+     "fixture_id": 138,
+     "home": "Newcastle",
+     "away": "Sunderland",
+     "ko_utc": "2026-12-06T14:00:00Z",
+     "ko_bj": "2026-12-06 22:00",
+     "m2k": 51.6
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（2 场均距开赛 51.6 分，落在 45–110 分窗口内；埃弗顿-富勒姆 / 纽卡斯尔-桑德兰 22:00 北京）"
+  }
+ ]
 }
