@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-06T13:08:30Z",
+ "updated_utc": "2026-12-06T15:11:32Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -42,7 +42,7 @@
   {
    "utc": "2026-12-02T18:11:42Z",
    "url": "https://aka.doubaocdn.com/s/pAv4sqm8Dp",
-   "sha256": "35f05e22c3d8fb1f31234443b14093b3a59072e158d5b6fe371d602e24b53068",
+   "sha256": "35f05e22c3d8fb1f31234443b14093b3a59072e158d5b6fe371d602e24b53068f",
    "bytes": 176461,
    "elements": 675,
    "fixtures": [
@@ -279,8 +279,29 @@
      "m2k": 51.6
     }
    ],
+   "active": false,
+   "purpose": "赛前窗口代抓（2 场均距开赛 51.6 分，落在 45–110 分窗口内；埃弗顿-富勒姆 / 纽卡斯尔-桑德兰 22:00 北京）",
+   "retired_utc": "2026-12-06T15:11:32Z",
+   "retired_reason": "fixture 135 埃弗顿-富勒姆、fixture 138 纽卡斯尔-桑德兰 均已于 2026-12-06T14:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-06T15:11:32Z",
+   "url": "https://aka.doubaocdn.com/s/7DmQXBH4wp",
+   "sha256": "1279533b4f5b82debb706ab284f25efc713d54c7a94701e1cc4a03eaf670940a",
+   "bytes": 181107,
+   "elements": 679,
+   "fixtures": [
+    {
+     "fixture_id": 140,
+     "home": "Spurs",
+     "away": "Arsenal",
+     "ko_utc": "2026-12-06T16:30:00Z",
+     "ko_bj": "2026-12-07 00:30",
+     "m2k": 78.5
+    }
+   ],
    "active": true,
-   "purpose": "赛前窗口代抓（2 场均距开赛 51.6 分，落在 45–110 分窗口内；埃弗顿-富勒姆 / 纽卡斯尔-桑德兰 22:00 北京）"
+   "purpose": "赛前窗口代抓（距开赛 78.5 分，落在 45–110 分窗口内；托特纳姆热刺-阿森纳 00:30 北京，本机夜间关机时段由云端代抓）"
   }
  ]
 }
