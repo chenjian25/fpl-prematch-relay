@@ -1,2 +1,0 @@
-raw-write-probe 2026-12-08T23:15Z by cloud agent
-purpose: verify text-file write + raw.githubusercontent serving; will be deleted in same round
