@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-12T14:15:00Z",
+ "updated_utc": "2026-12-12T16:12:00Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -337,10 +337,33 @@
      "m2k": 52.1
     }
    ],
-   "active": true,
+   "active": false,
    "purpose": "赛前窗口代抓（3 场均距开赛 52.1 分，落在 45–110 分窗口内；富勒姆-布伦特福德 / 伊普斯维奇-纽卡斯尔 / 利物浦-利兹 23:00 北京）",
    "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/2026-12-12T14:07:54Z.tsv",
-   "url_note": "main 分支 raw 写入后实测仍返 1001 B 旧缓存（HTTP 200，sha256_16=87fb848c2562cb77），故 url 指向不可变 commit 1168684e 的 raw；实测 24416 B、sha256_16=23b06fe66d71f7c3，与本地 TSV 逐字节一致"
+   "url_note": "main 分支 raw 写入后实测仍返 1001 B 旧缓存（HTTP 200，sha256_16=87fb848c2562cb77），故 url 指向不可变 commit 1168684e 的 raw；实测 24416 B、sha256_16=23b06fe66d71f7c3，与本地 TSV 逐字节一致",
+   "retired_utc": "2026-12-12T16:12:00Z",
+   "retired_reason": "fixture 145/147/148 均已于 2026-12-12T15:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-12T16:08:50Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/b7f368ba6ffd5e9661afc4849acc1c03027aaf1f/prematch/2026-12-12T16:08:50Z.tsv",
+   "sha256": "332f9da67f37b6f3a025800bfc3edd88cf42a1e057099f0901e3364a9cdb86a2",
+   "bytes": 24275,
+   "elements": 679,
+   "fixtures": [
+    {
+     "fixture_id": 149,
+     "home": "Man City",
+     "away": "Chelsea",
+     "ko_utc": "2026-12-12T17:30:00Z",
+     "ko_bj": "2026-12-13 01:30",
+     "m2k": 81.1
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（距开赛 81.1 分，落在 45–110 分窗口内；曼城-切尔西 01:30 北京，本机夜间关机时段由云端代抓）",
+   "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/2026-12-12T16:08:50Z.tsv",
+   "url_note": "main 分支 raw 写入后实测仍返 24269 B 旧缓存（HTTP 200，sha256_16=5701f13596b10b36，差异仅在 Udogie 行 cop_tr/cop_nr 为旧值），故 url 指向不可变 commit b7f368ba 的 raw；实测 24275 B、sha256_16=332f9da67f37b6f3，与本地 TSV 逐字节一致"
   }
  ]
 }
