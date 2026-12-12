@@ -1,0 +1,680 @@
+id	web_name	team	status	cop_tr	cop_nr	news
+1	Raya	ARS	a	100	100	
+2	Arrizabalaga	ARS	a			
+3	Meslier	ARS	a			
+4	Gabriel	ARS	a			
+5	J.Timber	ARS	a	100	100	
+6	Saliba	ARS	a	100	100	
+7	Lewis-Skelly	ARS	a			
+8	Calafiori	ARS	a	100	100	
+9	Hincapie	ARS	a	100	100	
+10	White	ARS	a	100	100	
+11	Mosquera	ARS	a	100	100	
+12	Saka	ARS	i	0	0	Thigh injury - Expected back 27 Dec
+13	Rice	ARS	a	100	100	
+14	Eze	ARS	a			
+15	Ødegaard	ARS	a			
+16	Madueke	ARS	a	100	100	
+17	Merino	ARS	a			
+18	Martinelli	ARS	u	0	0	Has joined Al Hilal permanently
+19	Zubimendi	ARS	d	75	75	Hamstring injury - 75% chance of playing
+20	Dowman	ARS	a	100	100	
+22	Nwaneri	ARS	u	0	0	Has joined Borussia Dortmund on loan for the rest of the season
+23	Fábio Vieira	ARS	u	0	0	Has joined Hamburger SV permanently
+24	Nelson	ARS	u	0	0	has departed the club as a free agent.
+25	Gyökeres	ARS	a			
+26	Havertz	ARS	a	100	100	
+27	G.Jesus	ARS	u	0	0	Has joined FC Barcelona permanently
+31	Konsa	ARS	a	100	100	
+452	Bruno G.	ARS	a	100	100	
+557	Tzolis	ARS	a	100	100	
+29	M.Bizot	AVL	a	100	100	
+30	Digne	AVL	u	0	0	Has joined Paris Saint-Germain permanently
+32	Cash	AVL	a	100	100	
+33	Mings	AVL	a	100	100	
+34	Pau	AVL	a	100	100	
+35	Bogarde	AVL	a			
+36	Maatsen	AVL	a	100	100	
+37	Lindelöf	AVL	a	100	100	
+38	A.García	AVL	u	0	0	Has joined Getafe on loan for the rest of the season
+39	Nedeljkovic	AVL	u	0	0	Has joined Rangers on loan for the rest of the season
+41	Buendía	AVL	a			
+44	Bailey	AVL	u	0	0	Has joined Olympiakos permanently
+45	McGinn	AVL	a			
+46	Barkley	AVL	a	100	100	
+47	Kamara	AVL	a	100	100	
+48	Onana	AVL	i	0	0	Knee injury - Unknown return date
+49	Iling Jr	AVL	u	0	0	Has joined Bolton Wanderers on loan for the rest of the season
+50	Burrowes	AVL	a			
+51	George Hemmings	AVL	a	100	100	
+52	Alysson	AVL	a	100	100	
+53	Manzambi	AVL	a	100	100	
+54	Gomes	AVL	a	100	100	
+55	Watkins	AVL	u	0	0	Has joined Al Hilal permanently
+56	Abraham	AVL	a	100	100	
+160	Garnacho	AVL	a			
+166	N.Jackson	AVL	a			
+582	Madjo	AVL	a	100	100	
+596	Ruggeri	AVL	a	100	100	
+597	Suzuki	AVL	a			
+606	Rowe	AVL	a			
+607	Lynch	AVL	u	0	0	Has joined Oxford United on loan until January
+611	Wan-Bissaka	AVL	a	100	100	
+618	Goretzka	AVL	a	100	100	
+630	Harwood-Bellis	AVL	a			
+631	Mbaye	AVL	a			
+667	Wright	AVL	a			
+672	Cissé	AVL	a			
+57	Petrović	BOU	a			
+58	Forster	BOU	a			
+59	Dennis	BOU	u	0	0	Has joined MK Dons permanently
+60	Hill	BOU	a			
+61	Truffert	BOU	a			
+62	Diakité	BOU	a			
+63	Milosavljević	BOU	a	100	100	
+64	Smith	BOU	a			
+65	J.Araujo	BOU	i	0	0	Thigh injury - Unknown return date
+66	Soler	BOU	a	100	100	
+67	Rayan	BOU	a			
+68	Tavernier	BOU	a			
+69	Scott	BOU	a	100	100	
+70	Kluivert	BOU	a	100	100	
+71	Cook	BOU	a			
+72	Gannon-Doak	BOU	a	100	100	
+73	Adams	BOU	a	100	100	
+74	Brooks	BOU	a	100	100	
+75	Christie	BOU	a	100	100	
+76	Tóth.A	BOU	i	0	0	Hamstring injury - Unknown return date
+77	Adli	BOU	a	100	100	
+78	Kroupi.Jr	BOU	a	100	100	
+79	Evanilson	BOU	a			
+80	Enes Ünal	BOU	u	0	0	Has joined Getafe permanently
+81	Rodríguez	BOU	a	100	100	
+566	Silva	BOU	a			
+573	Sanchez	BOU	i	0	0	Ankle injury - Unknown return date
+608	Jebbison	BOU	a			
+615	Di Gregorio	BOU	a			
+82	Kelleher	BRE	a			
+83	Valdimarsson	BRE	a			
+84	Collins	BRE	i	0	0	Knee injury - Expected back 19 Dec
+85	Van den Berg	BRE	a	100	100	
+86	Lewis-Potter	BRE	a			
+87	Ajer	BRE	d		75	Illness - 75% chance of playing
+88	Kayode	BRE	a			
+89	Henry	BRE	i	0	0	Hip injury - Unknown return date
+90	Hickey	BRE	i	0	0	Hamstring injury - Expected back 19 Dec
+92	Ji-soo	BRE	a			
+93	Schuster	BRE	i	0	0	Knock - Unknown return date
+94	Schade	BRE	a	100	100	
+95	O.Dango	BRE	a			
+96	Damsgaard	BRE	a	100	100	
+97	Jensen	BRE	a	100	100	
+98	Janelt	BRE	a	100	100	
+99	Milambo	BRE	a	0	100	
+100	Carvalho	BRE	a	100	100	
+102	Yarmoliuk	BRE	a	100	100	
+103	Dasilva	BRE	a	100	100	
+105	Anthony	BRE	a			
+106	Thiago	BRE	a	100	100	
+107	Furo	BRE	d	25	25	Foot injury - 25% chance of playing
+108	Wilson	BRE	i	0	0	Ankle injury - Expected back 19 Dec
+565	M.Sangaré	BRE	a			
+620	Diouf	BRE	a			
+657	Nunes	BRE	a			
+660	Fredrick	BRE	a			
+661	Balcombe	BRE	a			
+109	Verbruggen	BHA	a			
+111	Steele	BHA	a			
+113	F.Kadıoğlu	BHA	a	100	100	
+114	Boscagli	BHA	a	100	100	
+115	De Cuyper	BHA	a			
+116	Dunk	BHA	i	0	0	Hip injury - Unknown return date
+117	Coppola	BHA	a			
+118	Igor	BHA	u	0	0	Has joined Burnley permanently
+119	Costinha	BHA	a	100	100	
+120	Svoboda	BHA	a			
+121	Mitoma	BHA	i	0	0	Hamstring injury - Unknown return date
+122	Minteh	BHA	a	100	100	
+123	Hinshelwood	BHA	a	100	100	
+124	Groß	BHA	a			
+125	Georginio	BHA	a	100	100	
+126	O'Riley	BHA	d	75	75	Ankle injury - 75% chance of playing
+127	Gomez	BHA	a			
+128	Buonanotte	BHA	u	0	0	Has joined Elche on loan for the rest of the season
+129	Ayari	BHA	a	100	100	
+130	Wieffer	BHA	a	100	100	
+132	Howell	BHA	u	0	0	Has joined Leicester City on loan for the rest of the season
+133	Watson	BHA	u	0	0	Has joined Leicester City on loan for the rest of the season
+134	Oriola	BHA	a			
+135	Yohanna	BHA	i	0	0	Unspecified injury - Unknown return date
+137	Tzimas	BHA	d	50	50	Lack of match fitness - 50% chance of playing
+138	Kostoulas	BHA	a			
+139	Ferguson	BHA	i	0	0	Ankle injury - Unknown return date
+328	Struijk	BHA	a	100	100	
+504	Vuskovic	BHA	a	100	100	
+594	David	BHA	a			
+600	Osman	BHA	a			
+605	Yalcouyé	BHA	i	0	0	Knee injury - Unknown return date
+614	Hadjam	BHA	a	100	100	
+624	Cozier-Duberry	BHA	u	0	0	Has joined Middlesbrough on loan for the rest of the season
+639	Andrés	BHA	s	0	0	Suspended until 20 Dec
+652	Azeez	BHA	a	100	100	
+658	Ibrahim	BHA	a			
+28	Martinez	CHE	a	100	100	
+40	Rogers	CHE	a			
+101	Henderson	CHE	a	100	100	
+136	Welbeck	CHE	a	100	100	
+140	Sánchez	CHE	u	0	0	Has joined Como on loan for the rest of the season
+141	Jörgensen	CHE	u	0	0	Has joined RC Strasbourg on loan for the rest of the season
+142	James	CHE	i	0	0	Knee injury - Unknown return date
+143	Chalobah	CHE	u	0	0	Has joined Como permanently
+144	Gusto	CHE	a	100	100	
+145	Fofana	CHE	a	100	100	
+146	B.Badiashile	CHE	u	0	0	Has joined Napoli on loan for the rest of the season
+148	Hato	CHE	i	0	0	Back injury - Unknown return date
+149	Colwill	CHE	a			
+150	M.Sarr	CHE	u	0	0	Has joined Real Sociedad on loan for the rest of the season
+151	Acheampong	CHE	a	100	100	
+152	Palestra	CHE	a	100	100	
+154	Palmer	CHE	a	100	100	
+156	Neto	CHE	a			
+157	Estêvão	CHE	a			
+158	Gittens	CHE	a	100	100	
+159	Caicedo	CHE	a	100	100	
+161	Lavia	CHE	a			
+163	D.Essugo	CHE	u	0	0	Has joined RC Strasbourg on loan for the rest of the season
+164	Quenda	CHE	a	100	100	
+165	João Pedro	CHE	i	0	0	Thigh injury - Unknown return date
+168	Marc Guiu	CHE	u	0	0	Has joined RB Leipzig permanently
+169	Mheuka	CHE	a			
+170	Emegha	CHE	a	100	100	
+200	Lacroix	CHE	a	100	100	
+560	Penders	CHE	a			
+561	Anselmino	CHE	i	0	0	Thigh injury - Unknown return date
+568	Barco	CHE	a			
+583	Chavarria	CHE	a	100	100	
+662	Nicoll-Jazuli	CHE	a			
+669	Sharman-Lowe	CHE	a			
+670	Subuloye	CHE	a			
+91	Pinnock	COV	a			
+104	Onyeka	COV	a	100	100	
+110	Rushworth	COV	a			
+171	Dovin	COV	u	0	0	not included in squad.
+172	Wilson	COV	a			
+173	Thomas	COV	a	100	100	
+174	Kitching	COV	u	0	0	Has joined Sheffield United on loan for the rest of the season
+175	van Ewijk	COV	a	100	100	
+176	Dasilva	COV	a			
+177	Kesler-Hayden	COV	a	100	100	
+178	Bidwell	COV	a			
+179	Latibeaudiere	COV	a			
+180	Woolfenden	COV	i	0	0	Knee injury - Unknown return date
+181	Brau	COV	u	0	0	Has joined Academico de Viseu on loan for the rest of the season
+182	Amenda	COV	d	75	75	Calf injury - 75% chance of playing
+183	Rudoni	COV	a	100	100	
+184	Grimes	COV	a			
+185	Sakamoto	COV	a			
+186	Mason-Clark	COV	a	100	100	
+187	Eccles	COV	i	0	0	Ankle injury - Unknown return date
+188	Torp	COV	a			
+189	Shepherd	COV	a			
+190	Tchaouna	COV	a			
+191	Borges Rodrigues	COV	u	0	0	Has joined Burton Albion on loan for the rest of the season
+192	Andrews	COV	u	0	0	Has joined Oxford United on loan for the rest of the season
+193	Wright	COV	i	0	0	Lack of match fitness - Unknown return date
+194	Thomas-Asante	COV	a			
+195	Simms	COV	a			
+196	Markelo	COV	u	0	0	Has joined Shabab Al-Ahli Dubai permanently
+197	Bassette	COV	u	0	0	Has joined KVC Westerlo on loan for the rest of the season
+492	Awoniyi	COV	i	0	0	Ankle injury - Unknown return date
+575	Yirenkyi	COV	d	75	75	Unspecified injury - 75% chance of playing
+584	Hamer	COV	a			
+599	Cherif	COV	a			
+623	Bentley	COV	a			
+655	Gboho	COV	a			
+656	Mfuni	COV	a			
+42	Guessand	CRY	a	100	100	
+153	Disasi	CRY	a	100	100	
+198	Henderson	CRY	a	100	100	
+199	Benitez	CRY	a			
+202	Richards	CRY	a			
+203	Canvot	CRY	a			
+204	Mitchell	CRY	d	75	75	Knee injury - 75% chance of playing
+205	Sosa	CRY	u	0	0	Has joined FC Cologne on loan for the rest of the season
+206	Chadi Riad	CRY	i	0	0	Knee injury - Unknown return date
+207	Mingueza	CRY	a	100	100	
+208	Sarr	CRY	i	0	0	Groin injury - Expected back 13 Dec
+210	Wharton	CRY	a	100	100	
+211	Yeremy	CRY	a	100	100	
+212	Hughes	CRY	a			
+213	Lerma	CRY	a			
+214	Kamada	CRY	a			
+215	Devenny	CRY	u	0	0	Has joined Stoke City permanently
+216	Esse	CRY	u	0	0	Has joined Millwall on loan for the rest of the season
+217	M.França	CRY	u	0	0	Has joined Alverca on loan for the rest of the season
+218	Doucouré	CRY	a			
+219	J.Rak-Sakyi	CRY	u	0	0	has joined  Kasimpasa on loan for the rest of the seaon.
+220	Cardines	CRY	u	0	0	Has joined Bristol City on loan for the rest of the season
+221	Drakes-Thomas	CRY	a			
+222	Strand Larsen	CRY	a	100	100	
+223	Mateta	CRY	a	100	100	
+224	Nketiah	CRY	a	100	100	
+225	Uche	CRY	u	0	0	has returned to Getafe CF
+241	McNeil	CRY	a			
+555	Matthews	CRY	a			
+577	Tomiyasu	CRY	a	100	100	
+588	Khalaili	CRY	a	100	100	
+595	Gozo	CRY	a			
+633	Ahanor	CRY	a			
+643	Chilwell	CRY	d	75	75	Illness - 75% chance of playing
+644	Timber	CRY	a	100	100	
+647	Osorio	CRY	a			
+21	Nørgaard	EVE	i	0	0	Achilles injury - Unknown return date
+209	Johnson	EVE	a			
+226	Pickford	EVE	a			
+227	Travers	EVE	a			
+228	King	EVE	a			
+229	Tarkowski	EVE	a	100	100	
+230	Branthwaite	EVE	a	100	100	
+231	Keane	EVE	a			
+232	O'Brien	EVE	a			
+233	Mykolenko	EVE	a	100	100	
+234	Patterson	EVE	u	0	0	Has joined Torino permanently
+235	Aznou	EVE	u	0	0	Has joined Malaga on loan for the rest of the season
+236	Dewsbury-Hall	EVE	a			
+238	Grealish	EVE	a	100	100	
+239	Garner	EVE	a	100	100	
+242	George	EVE	a			
+243	Alcaraz	EVE	a			
+244	Armstrong	EVE	a	100	100	
+245	Dibling	EVE	a			
+246	Röhl	EVE	a	100	100	
+247	Hackney	EVE	a	100	100	
+248	Beto	EVE	u	0	0	Has joined Fiorentina permanently
+249	Barry	EVE	a			
+649	Maitland-Niles	EVE	a			
+654	Graham	EVE	a			
+676	G. Pickford	EVE	a			
+250	Leno	FUL	a			
+251	Lecomte	FUL	i	0	0	Achilles injury - Unknown return date
+252	McNally	FUL	u	0	0	Has joined York City on loan for the rest of the season
+253	Andersen	FUL	a	100	100	
+254	Robinson	FUL	a	100	100	
+255	J.Cuenca	FUL	a			
+256	Tete	FUL	a	100	100	
+257	Bassey	FUL	s	0	0	Suspended until 19 Dec
+258	Castagne	FUL	a			
+261	Iwobi	FUL	a			
+262	Smith Rowe	FUL	i	0	0	Hip injury - Unknown return date
+263	Kevin	FUL	a			
+264	Bobb	FUL	i	0	0	Groin injury - Expected back 16 Jan
+265	Berge	FUL	a			
+266	Cairney	FUL	a	100	100	
+268	King	FUL	i	0	0	Ankle injury - Expected back 16 Jan
+269	Sessegnon	FUL	i	0	0	Thigh injury - Unknown return date
+270	Reed	FUL	a			
+271	Muniz	FUL	a			
+272	Kusi-Asare	FUL	a			
+569	Gonzalo	FUL	a			
+570	Palacios	FUL	a			
+580	Charles	FUL	a			
+610	De Fougerolles	FUL	u	0	0	has joined  Real Salt Lake on loan for the rest of the seaon.
+626	Zepa	FUL	a			
+635	Larsson	FUL	i	0	0	Muscular injury - Expected back 26 Dec
+636	Ángel	FUL	a			
+650	Affengruber	FUL	a	100	100	
+674	Kaiser	FUL	a			
+240	Iroegbunam	HUL	i	0	0	Hamstring injury - Unknown return date
+273	Phillips	HUL	a			
+274	Butland	HUL	a	100	100	
+275	Cartwright	HUL	u	0	0	Has joined Grimsby Town on loan for the rest of the season
+276	Lo-Tutala	HUL	u	0	0	Has joined Colchester United on loan for the rest of the season
+277	Egan	HUL	a			
+278	Hughes	HUL	a	100	100	
+279	Ajayi	HUL	a	100	100	
+280	Coyle	HUL	a	100	100	
+281	Drameh	HUL	u	0	0	Has joined Genoa permanently
+282	Giles	HUL	a	100	100	
+283	Jacob	HUL	u	0	0	Has joined Newport County on loan until January
+284	McCarthy	HUL	a			
+285	McNair	HUL	a	100	100	
+286	Belloumi	HUL	a	100	100	
+287	Millar	HUL	u	0	0	Has joined Birmingham on loan for the rest of the season
+288	Dowell	HUL	a			
+289	Crooks	HUL	a	100	100	
+290	Slater	HUL	a			
+291	Matazo	HUL	i	0	0	Knee injury - Unknown return date
+292	Ömür	HUL	a			
+293	Kamara	HUL	u	0	0	Has joined Portsmouth permanently
+294	Zambrano	HUL	a	100	100	
+295	McBurnie	HUL	a	100	100	
+296	Akintola	HUL	u	0	0	Has joined Omonoia FC permanently
+297	Gyabi	HUL	d	75	75	Thigh injury - 75% chance of playing
+298	Destan	HUL	u	0	0	Has joined Konyaspor permanently
+299	Burstow	HUL	u	0	0	Has joined Sheffield Wednesday on loan for the rest of the season
+340	Gelhardt	HUL	d	50	50	Thigh injury - 50% chance of playing
+556	Targett	HUL	i	0	0	Ankle injury - Unknown return date
+563	Morita	HUL	i	0	0	Groin injury - Unknown return date
+572	Tzolakis	HUL	a			
+574	Hjertø-Dahl	HUL	a			
+576	Stroud	HUL	i	0	0	Calf injury - Unknown return date
+585	Herrington	HUL	a			
+586	Mendy	HUL	a	100	100	
+589	Gourna-Douath	HUL	a	100	100	
+617	Cho	HUL	a	100	100	
+632	Ansah	HUL	a	100	100	
+637	Vaz	HUL	a	100	100	
+638	Norton-Cuffy	HUL	a	100	100	
+642	Thomas	HUL	a			
+645	Mouzakitis	HUL	a			
+259	Diop	IPS	a			
+267	Lukić	IPS	a	100	100	
+300	Walton	IPS	a			
+301	Palmer	IPS	a			
+302	Button	IPS	a			
+303	Kipré	IPS	a			
+304	O'Shea	IPS	a			
+305	Davis	IPS	a	100	100	
+306	Greaves	IPS	a			
+307	Johnson	IPS	u	0	0	Has joined Stoke City on loan for the rest of the season
+308	Furlong	IPS	i	0	0	Knee injury - Unknown return date
+309	Núñez	IPS	a			
+310	Matusiwa	IPS	a	100	100	
+311	Burns	IPS	u	0	0	Has joined Leicester City permanently
+312	Taylor	IPS	a	100	100	
+313	Clarke	IPS	a			
+314	Ogbene	IPS	u	0	0	Has joined Lincoln City on loan until January
+315	Fatawu	IPS	a	100	100	
+316	Emersonn	IPS	a	100	100	
+317	Hirst	IPS	u	0	0	Has joined Stoke City permanently
+318	Philogene	IPS	a	100	100	
+319	Szmodics	IPS	u	0	0	Has joined Derby County on loan for the rest of the season
+320	Akpom	IPS	a			
+321	Walle Egeli	IPS	a			
+322	Al-Hamadi	IPS	u	0	0	Has joined Sheffield Wednesday on loan for the rest of the season
+323	McAteer	IPS	a			
+324	Mehmeti	IPS	a			
+554	Van Oevelen	IPS	u	0	0	Has joined Valencia on loan for the rest of the season
+562	Maeda	IPS	a			
+564	Scherpen	IPS	a			
+571	Florentino	IPS	a	100	100	
+591	Enciso	IPS	a	100	100	
+592	Ouattara	IPS	a			
+602	Humphreys	IPS	u	0	0	Has joined Huddersfield Town on loan for the rest of the season
+619	Palacios	IPS	i	0	0	Hamstring injury - Unknown return date
+640	Flemming	IPS	a			
+260	Wilson	LEE	a	100	100	
+326	Perri	LEE	u	0	0	Has joined Torino on loan for the rest of the season
+327	Bijol	LEE	a			
+329	Rodon	LEE	a	100	100	
+330	Bogle	LEE	a	100	100	
+331	Gudmundsson	LEE	a	100	100	
+332	Justin	LEE	a			
+333	Bornauw	LEE	u	0	0	Has joined Hamburg SV on loan for the rest of the season
+334	Muharemović	LEE	a			
+335	Stach	LEE	a	75	100	
+336	Okafor	LEE	i	0	0	Thigh injury - Expected back 1 Jan
+337	Aaronson	LEE	i	0	0	Foot injury - Unknown return date
+338	Ampadu	LEE	a			
+339	Longstaff	LEE	a			
+341	Gnonto	LEE	u	0	0	Has joined ACF Fiorentina on loan for the rest of the season
+342	Harrison	LEE	u	0	0	Has joined New England Revolution permanently
+343	James	LEE	a	50	100	
+344	Gruev	LEE	a	100	100	
+345	Tanaka	LEE	a			
+346	Calvert-Lewin	LEE	a	100	100	
+347	Nmecha	LEE	a	75	100	
+348	Piroe	LEE	u	0	0	Has joined West Ham United on loan for the rest of the season
+349	Mateo Joseph	LEE	i	0	0	Knee injury - Unknown return date
+385	Trafford	LEE	a			
+598	Elvedi	LEE	a	100	100	
+603	Lienou	LEE	a			
+604	Cresswell	LEE	a			
+625	Cairns	LEE	a			
+629	Zetterer	LEE	a			
+641	Bard	LEE	a			
+648	Bahoya	LEE	a	100	100	
+350	A.Becker	LIV	a			
+351	Mamardashvili	LIV	a			
+352	Woodman	LIV	a			
+353	Pecsi	LIV	u	0	0	Has joined TSV Hartberg on loan for the rest of the season
+354	Jaros	LIV	i	0	0	Knee injury - Unknown return date
+355	Davies	LIV	a			
+356	Virgil	LIV	d	50	50	Knee injury - 50% chance of playing
+357	Frimpong	LIV	a	100	100	
+358	Kerkez	LIV	a			
+359	Gomez	LIV	a	100	100	
+360	Bradley	LIV	i	0	0	Knee injury - Unknown return date
+361	Lucky	LIV	a			
+362	Jacquet	LIV	a	100	100	
+363	Leoni	LIV	i	0	0	Knee injury - Unknown return date
+364	Tsimikas	LIV	a			
+365	Ramsay	LIV	u	0	0	Has joined St Mirren on loan for the rest of the season
+366	Wirtz	LIV	a	100	100	
+367	Gakpo	LIV	a	100	100	
+368	Szoboszlai	LIV	a	100	100	
+369	Ngumoha	LIV	a			
+370	Chiesa	LIV	a	100	100	
+371	Gravenberch	LIV	i	0	0	Foot injury - Unknown return date
+372	Mac Allister	LIV	s	0	0	Suspended until 19 Dec
+373	C.Jones	LIV	u	0	0	Has joined Internazionale permanently
+374	Endo	LIV	a	100	100	
+375	Nyoni	LIV	a			
+376	Bajcetic	LIV	u	0	0	Has joined Celta Vigo permanently
+377	Munoz	LIV	a	100	100	
+378	McConnell	LIV	a			
+379	Isak	LIV	a	100	100	
+380	Ekitiké	LIV	i	0	0	Achilles injury - Unknown return date
+381	Koumas	LIV	a			
+382	Danns	LIV	a	100	100	
+383	Elliott	LIV	u	0	0	Has joined Valencia on loan for the rest of the season
+579	Araujo	LIV	a			
+627	Barcola	LIV	s	0	0	Suspended until 19 Dec
+678	Chambers	LIV	a			
+155	Enzo	MCI	a			
+237	Ndiaye	MCI	a			
+384	Donnarumma	MCI	a			
+386	Bettinelli	MCI	a			
+387	O'Reilly	MCI	a	100	100	
+388	Guéhi	MCI	a	100	100	
+389	Matheus N.	MCI	a	100	100	
+390	Rúben	MCI	a			
+391	Gvardiol	MCI	a	100	100	
+392	Aït-Nouri	MCI	a			
+393	Khusanov	MCI	a	100	100	
+394	Alleyne	MCI	u	0	0	Has joined Burnley on loan for the rest of the season
+395	Lewis	MCI	a			
+396	Vitor Reis	MCI	a			
+397	Semenyo	MCI	a	100	100	
+398	Foden	MCI	a	100	100	
+399	Cherki	MCI	a			
+400	Doku	MCI	a	100	100	
+402	Rodrigo	MCI	u	0	0	Has joined Barcelona permanently
+404	Reijnders	MCI	u	0	0	Has joined Al Qadsiah permanently
+406	Kovačić	MCI	d	75	75	Unspecified injury - 75% chance of playing
+407	Echeverri	MCI	u	0	0	Has joined Benfica on loan for the rest of the season
+408	Phillips	MCI	u	0	0	Has joined Sheffield United on loan for the rest of the season
+409	Mukasa	MCI	u	0	0	has joined West Ham on loan for the rest of the seaon.
+410	Monga	MCI	u	0	0	Has joined Swansea City on loan for the rest of the season
+411	Haaland	MCI	a	100	100	
+481	Anderson	MCI	a	100	100	
+587	Rulli	MCI	a			
+616	Bouaddi	MCI	a			
+621	McAidoo	MCI	a			
+622	Braithwaite	MCI	a			
+628	Allan	MCI	a			
+653	Samba	MCI	a			
+43	Tielemans	MUN	a	100	100	
+131	Baleba	MUN	i	0	0	Hamstring injury - Expected back 1 Feb
+162	Andrey Santos	MUN	a			
+325	Darlow	MUN	a	100	100	
+412	Lammens	MUN	a			
+413	Bayindir	MUN	u	0	0	Has joined Celta Vigo on loan for the rest of the season
+414	Heaton	MUN	a	100	100	
+415	Dorgu	MUN	a	100	100	
+416	De Ligt	MUN	a	100	100	
+417	Dalot	MUN	a			
+418	Maguire	MUN	a	100	100	
+419	Martinez	MUN	d	25	25	Unspecified injury - 25% chance of playing
+420	Yoro	MUN	i	0	0	Hamstring injury - Unknown return date
+421	Heaven	MUN	a	100	100	
+422	Mazraoui	MUN	a	100	100	
+423	Shaw	MUN	a	100	100	
+424	Amass	MUN	a			
+425	Fredricson	MUN	u	0	0	Has joined Lausanne-Sport permanently
+426	B.Fernandes	MUN	a	100	100	
+427	Mbeumo	MUN	a			
+428	Cunha	MUN	a			
+429	Rashford	MUN	d	75	75	Hip injury - 75% chance of playing
+430	Mount	MUN	a	100	100	
+431	Amad	MUN	a	100	100	
+432	Mainoo	MUN	d	75	75	Illness - 75% chance of playing
+433	Ugarte	MUN	i	0	0	Knee injury - Unknown return date
+434	J.Fletcher	MUN	a			
+435	Lacey	MUN	a			
+436	Collyer	MUN	u	0	0	Has joined West Brom permanently
+437	Bendito Mantato	MUN	a			
+438	Fletcher	MUN	a			
+439	Šeško	MUN	i	0	0	Shin injury - Unknown return date
+440	Zirkzee	MUN	a			
+441	Obi	MUN	u	0	0	Has joined Willem II on loan for the rest of the season
+405	N.Gonzalez	NEW	a	100	100	
+442	Pope	NEW	a			
+443	Gillespie	NEW	a			
+444	Jaouen	NEW	i	0	0	Hamstring injury - Unknown return date
+445	Thiaw	NEW	a			
+446	Schär	NEW	a	100	100	
+447	Botman	NEW	a			
+448	Burn	NEW	a	100	100	
+449	Hall	NEW	a	100	100	
+450	Livramento	NEW	i	0	0	Hamstring injury - Unknown return date
+451	A.Murphy	NEW	u	0	0	Has joined FC Kaiserslautern on loan for the rest of the season
+453	Barnes	NEW	a			
+454	Elanga	NEW	a	100	100	
+456	J.Ramsey	NEW	a	100	100	
+457	J.Murphy	NEW	a			
+458	Joelinton	NEW	a	100	100	
+459	L.Miley	NEW	a	100	100	
+460	Willock	NEW	a			
+461	Touré	NEW	a	100	100	
+462	Steur	NEW	a	75	100	
+463	Woltemade	NEW	u	0	0	Has joined Juventus on loan for the rest of the season
+464	Wissa	NEW	a			
+465	Osula	NEW	a	100	100	
+466	Neave	NEW	u	0	0	Has joined Wolves on loan for the rest of the season
+559	Bamba	NEW	a			
+567	Horníček	NEW	a			
+593	Dedić	NEW	s	0	0	Suspended until 19 Dec
+609	Shahar	NEW	u	0	0	has joined Arouca on loan for the rest of the seaon.
+634	Fernandez-Pardo	NEW	a	100	100	
+659	Miley	NEW	a			
+663	Pivas	NEW	a			
+664	Salia	NEW	a			
+665	Mills	NEW	a			
+666	Thompson	NEW	a			
+167	Delap	NFO	a	100	100	
+201	Muñoz	NFO	a			
+467	Sels	NFO	a			
+468	John	NFO	a			
+469	N.Williams	NFO	a	100	100	
+470	Morato	NFO	u	0	0	Has joined West Ham on loan for the rest of the season
+471	Milenković	NFO	a	100	100	
+472	Murillo	NFO	a	100	100	
+473	Aina	NFO	a			
+474	Jair Cunha	NFO	a	100	100	
+475	Savona	NFO	i	0	0	Knee injury - Unknown return date
+476	O.Richards	NFO	a			
+477	Abbott	NFO	u	0	0	Has joined Southampton on loan for the rest of the season
+478	Netz	NFO	a			
+479	Bindon	NFO	u	0	0	Has joined Charlton Athletic on loan for the rest of the season
+480	Gibbs-White	NFO	a	100	100	
+482	Hudson-Odoi	NFO	a	100	100	
+483	Ndoye	NFO	a	100	100	
+484	Hutchinson	NFO	u	0	0	Has joined AC Milan on loan for the rest of the season
+485	Bakwa	NFO	u	0	0	Has joined Lille on loan for the rest of the season
+486	McAtee	NFO	i	0	0	Hamstring injury - Expected back 2 Jan
+487	Dominguez	NFO	i	0	0	Muscular injury - Expected back 30 Dec
+488	I.Sangaré	NFO	a	100	100	
+489	Yates	NFO	a	100	100	
+490	Wood	NFO	a			
+491	Igor Jesus	NFO	d	75	75	Illness - 75% chance of playing
+493	Kalimuendo	NFO	a			
+558	Schlager	NFO	a	100	100	
+581	Diomande	NFO	a			
+590	Benda	NFO	a			
+679	McDonnell	NFO	a			
+112	Van Hecke	TOT	a	100	100	
+147	Tosin	TOT	a	100	100	
+401	Marmoush	TOT	a	100	100	
+403	Sávio	TOT	i	0	0	Hamstring injury - Unknown return date
+455	Tonali	TOT	a	100	100	
+494	Vicario	TOT	u	0	0	Has joined Juventus on loan for the rest of the season
+495	Austin	TOT	a			
+496	Kinsky	TOT	a			
+497	Dubravka	TOT	a			
+498	Senesi	TOT	a			
+499	Pedro Porro	TOT	a	100	100	
+500	Romero	TOT	u	0	0	Has joined Atletico Madrid permanently
+502	Robertson	TOT	a	100	100	
+503	Van de Ven	TOT	a	100	100	
+505	Spence	TOT	u	0	0	Has joined Internazionale permanently
+506	Udogie	TOT	a			
+507	Phillips	TOT	u	0	0	Has joined Middlesbrough permanently
+508	Davies	TOT	a			
+509	Byfield	TOT	a			
+510	Rowswell	TOT	a			
+511	Souza	TOT	u	0	0	Has joined FC Porto on loan for the rest of the season
+512	Kudus	TOT	a	100	100	
+513	Xavi	TOT	i	0	0	Knee injury - Unknown return date
+514	Tel	TOT	a	100	100	
+515	Maddison	TOT	a	100	100	
+516	Bentancur	TOT	a	100	100	
+517	Odobert	TOT	i	0	0	Knee injury - Unknown return date
+518	P.M.Sarr	TOT	u	0	0	Has joined Juventus on loan for the rest of the season
+519	Gallagher	TOT	a			
+520	Bergvall	TOT	a	100	100	
+521	Kulusevski	TOT	a	100	100	
+522	Gray	TOT	a			
+523	Moore	TOT	u	0	0	Has joined FC Köln on loan for the rest of the season
+524	Olusesi	TOT	a			
+525	Fernandes	TOT	a			
+526	Solanke	TOT	a			
+527	Richarlison	TOT	u	0	0	not included in squad.
+528	Scarlett	TOT	u	0	0	Has joined Leyton Orient permanently
+578	Mudryk	TOT	i	0	0	Ankle injury - Unknown return date
+601	Williams-Barnett	TOT	a			
+671	Gunter	TOT	a			
+501	Danso	SUN	a	100	100	
+529	Roefs	SUN	a			
+530	Patterson	SUN	u	0	0	Has joined Wrexham permanently
+531	Ellborg	SUN	a			
+532	Ballard	SUN	i	0	0	Hamstring injury - Unknown return date
+533	Mukiele	SUN	a	100	100	
+534	Hume	SUN	a			
+535	Alderete	SUN	d	75	75	Illness - 75% chance of playing
+536	Reinildo	SUN	d	75	75	Unspecified injury - 75% chance of playing
+537	Seelt	SUN	u	0	0	Has joined Swansea City on loan for the rest of the season
+538	Hjelde	SUN	u	0	0	Has joined KV Mechelen on loan for the rest of the season
+539	O'Nien	SUN	a			
+540	Masuaku	SUN	u	0	0	Has joined Konyaspor permanently
+541	Meunier	SUN	s	0	0	Suspended until 20 Dec
+542	E.Le Fée	SUN	i	0	0	Knee injury - Unknown return date
+543	Diarra	SUN	d	75	75	Muscular injury - 75% chance of playing
+544	Xhaka	SUN	i	0	0	Calf injury - Unknown return date
+545	Sadiki	SUN	d	75	75	Calf injury - 75% chance of playing
+546	Adingra	SUN	u	0	0	Has joined Ajax on loan for the rest of the season
+547	Mundle	SUN	i	0	0	Knee injury - Unknown return date
+548	Rigg	SUN	a			
+549	Talbi	SUN	a			
+550	Jocelin.T	SUN	a			
+551	N.Angulo	SUN	a			
+552	Brobbey	SUN	d	75	75	Muscular injury - 75% chance of playing
+553	Isidor	SUN	a	100	100	
+612	Methalie	SUN	a	100	100	
+613	Ahoka	SUN	a			
+646	Fofana	SUN	a			
+651	J.Angulo	SUN	a			
+668	Tutierov	SUN	a			
+673	Browne	SUN	a			
+675	Proctor	SUN	a			
+677	Jones	SUN	a			
