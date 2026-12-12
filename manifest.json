@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-06T15:11:32Z",
+ "updated_utc": "2026-12-12T14:15:00Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -300,8 +300,47 @@
      "m2k": 78.5
     }
    ],
+   "active": false,
+   "purpose": "赛前窗口代抓（距开赛 78.5 分，落在 45–110 分窗口内；托特纳姆热刺-阿森纳 00:30 北京，本机夜间关机时段由云端代抓）",
+   "retired_utc": "2026-12-12T14:15:00Z",
+   "retired_reason": "fixture 140 已于 2026-12-06T16:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-12T14:07:54Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/1168684eefb64e8a83ee4cc294a82ea0d7d810cc/prematch/2026-12-12T14:07:54Z.tsv",
+   "sha256": "23b06fe66d71f7c30a1dffab9a8daa8ccb315f2e53ed45f3ce660d67d0d86c24",
+   "bytes": 24416,
+   "elements": 679,
+   "fixtures": [
+    {
+     "fixture_id": 145,
+     "home": "Fulham",
+     "away": "Brentford",
+     "ko_utc": "2026-12-12T15:00:00Z",
+     "ko_bj": "2026-12-12 23:00",
+     "m2k": 52.1
+    },
+    {
+     "fixture_id": 147,
+     "home": "Ipswich Town",
+     "away": "Newcastle",
+     "ko_utc": "2026-12-12T15:00:00Z",
+     "ko_bj": "2026-12-12 23:00",
+     "m2k": 52.1
+    },
+    {
+     "fixture_id": 148,
+     "home": "Liverpool",
+     "away": "Leeds",
+     "ko_utc": "2026-12-12T15:00:00Z",
+     "ko_bj": "2026-12-12 23:00",
+     "m2k": 52.1
+    }
+   ],
    "active": true,
-   "purpose": "赛前窗口代抓（距开赛 78.5 分，落在 45–110 分窗口内；托特纳姆热刺-阿森纳 00:30 北京，本机夜间关机时段由云端代抓）"
+   "purpose": "赛前窗口代抓（3 场均距开赛 52.1 分，落在 45–110 分窗口内；富勒姆-布伦特福德 / 伊普斯维奇-纽卡斯尔 / 利物浦-利兹 23:00 北京）",
+   "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/2026-12-12T14:07:54Z.tsv",
+   "url_note": "main 分支 raw 写入后实测仍返 1001 B 旧缓存（HTTP 200，sha256_16=87fb848c2562cb77），故 url 指向不可变 commit 1168684e 的 raw；实测 24416 B、sha256_16=23b06fe66d71f7c3，与本地 TSV 逐字节一致"
   }
  ]
 }
