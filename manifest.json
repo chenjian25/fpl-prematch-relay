@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-13T15:08:47Z",
+ "updated_utc": "2026-12-13T18:10:00Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -422,10 +422,33 @@
      "m2k": 82.7
     }
    ],
-   "active": true,
+   "active": false,
    "purpose": "赛前窗口代抓（距开赛 82.7 分，落在 45–110 分窗口内；考文垂-阿斯顿维拉 00:30 北京，本机夜间关机时段由云端代抓）",
    "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/2026-12-13T15:07:26Z.tsv",
-   "url_note": "本次 main 分支 raw 实测已同步：HTTP 200、24318 B、sha256_16=e5b68d2d2c5f2cc7，与本地 TSV 逐字节 cmp 一致；url 仍固定指向不可变 commit 25bcd1a3 的 raw，避免 CDN 缓存回退"
+   "url_note": "本次 main 分支 raw 实测已同步：HTTP 200、24318 B、sha256_16=e5b68d2d2c5f2cc7，与本地 TSV 逐字节 cmp 一致；url 仍固定指向不可变 commit 25bcd1a3 的 raw，避免 CDN 缓存回退",
+   "retired_utc": "2026-12-13T18:10:00Z",
+   "retired_reason": "fixture 143 考文垂-阿斯顿维拉已于 2026-12-13T16:30Z 开赛，且已有更临近开赛的新快照 2026-12-13T18:07:49Z（fixture 144，m2k 52.1）；本条转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-13T18:07:49Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/e00c8a1e7dd5ce56feba0955de65ed58c9f0b288/prematch/20261213T180749Z.tsv",
+   "sha256": "af24e9af964ccd2161ea0fb82403e716065f270dbc45c28acfdc77b4f20a1d6f",
+   "bytes": 24249,
+   "elements": 682,
+   "fixtures": [
+    {
+     "fixture_id": 144,
+     "home": "Crystal Palace",
+     "away": "Man Utd",
+     "ko_utc": "2026-12-13T19:00:00Z",
+     "ko_bj": "2026-12-14 03:00",
+     "m2k": 52.1
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（距开赛 52.1 分，落在 45–110 分窗口内；水晶宫-曼联 03:00 北京，本机夜间关机时段由云端代抓）",
+   "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/20261213T180749Z.tsv",
+   "url_note": "main 分支 raw 实测 HTTP 200、24249 B、sha256_16=af24e9af964ccd21，与本地 TSV 逐字节 cmp 一致；url 固定指向不可变 commit e00c8a1e 的 raw，避免 CDN 缓存回退"
   }
  ]
 }
