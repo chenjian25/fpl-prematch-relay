@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-14T18:17:00Z",
+ "updated_utc": "2026-12-14T19:12:00Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -468,11 +468,35 @@
      "m2k": 106.3
     }
    ],
-   "active": true,
+   "active": false,
    "purpose": "赛前窗口代抓（距开赛 106.3 分，落在 45–110 分窗口内；赫尔城-热刺 04:00 北京，本机夜间关机时段由云端代抓）",
    "source_gz_sha256": "611ef58dd890b3627688963ce7787ae19fc3ddb63eb59baea031994ca6a7c8dc",
    "source_gz_bytes": 182357,
-   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致"
+   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致",
+   "retired_utc": "2026-12-14T19:12:00Z",
+   "retired_reason": "同一 fixture 146 Hull City-Spurs 已有更临近开赛的新快照 2026-12-14T19:08:32Z（m2k 51.5），本条转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-14T19:08:32Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/20261214T190832Z.tsv",
+   "sha256": "0a0dcfcb0db6c9d21c2122838e723f8b9480d8823c9f5b636060d207e3599f5b",
+   "bytes": 24452,
+   "elements": 683,
+   "fixtures": [
+    {
+     "fixture_id": 146,
+     "home": "Hull City",
+     "away": "Spurs",
+     "ko_utc": "2026-12-14T20:00:00Z",
+     "ko_bj": "2026-12-15 04:00",
+     "m2k": 51.5
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（距开赛 51.5 分，落在 45–110 分窗口内；赫尔城-热刺 04:00 北京，本机夜间关机时段由云端代抓；同比赛第二抓，比 18:13:35Z 那版更临场）",
+   "source_gz_sha256": "9e4c1a8153002bef9fabe6e49015d4fedd5c6b7383daa5edfddb09beebbb4357",
+   "source_gz_bytes": 182304,
+   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致；本版与 18:13:35Z 版内容逐字节相同（伤停无变化），仍按新快照独立留档"
   }
  ]
 }
