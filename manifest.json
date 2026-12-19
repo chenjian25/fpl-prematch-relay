@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-14T19:12:00Z",
+ "updated_utc": "2026-12-19T11:12:30Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -492,11 +492,36 @@
      "m2k": 51.5
     }
    ],
-   "active": true,
+   "active": false,
    "purpose": "赛前窗口代抓（距开赛 51.5 分，落在 45–110 分窗口内；赫尔城-热刺 04:00 北京，本机夜间关机时段由云端代抓；同比赛第二抓，比 18:13:35Z 那版更临场）",
    "source_gz_sha256": "9e4c1a8153002bef9fabe6e49015d4fedd5c6b7383daa5edfddb09beebbb4357",
    "source_gz_bytes": 182304,
-   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致；本版与 18:13:35Z 版内容逐字节相同（伤停无变化），仍按新快照独立留档"
+   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致；本版与 18:13:35Z 版内容逐字节相同（伤停无变化），仍按新快照独立留档",
+   "retired_utc": "2026-12-19T11:12:30Z",
+   "retired_reason": "fixture 146 Hull City-Spurs 已于 2026-12-14T20:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-19T11:07:17Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/6d2ef91d869ae92a5757e12571eda93dced034e4/prematch/20261219T110717Z.tsv",
+   "sha256": "748b5e8cb2e63f271e7d9d574563c4744ae9d75034c470ab82af5299f8daeb5f",
+   "bytes": 24796,
+   "elements": 683,
+   "fixtures": [
+    {
+     "fixture_id": 153,
+     "home": "Brentford",
+     "away": "Newcastle",
+     "ko_utc": "2026-12-19T12:30:00Z",
+     "ko_bj": "2026-12-19 20:30",
+     "m2k": 82.7
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（距开赛 82.7 分，落在 45–110 分窗口内；布伦特福德-纽卡斯尔 20:30 北京）",
+   "source_gz_sha256": "1b05aed12b10e7415c8d6ce2e88c0eb056d2f54ff94f34ef598cc3a96fe22e0a",
+   "source_gz_bytes": 185466,
+   "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/20261219T110717Z.tsv",
+   "url_note": "main 分支 raw 写入后实测仍返 24795 B 旧缓存（HTTP 200，sha256_16=fce45186565df652，为首版缺末尾换行），故 url 指向不可变 commit 6d2ef91d 的 raw；实测 24796 B、sha256_16=748b5e8cb2e63f27，与本地 TSV 逐字节 cmp 一致"
   }
  ]
 }
