@@ -1,6 +1,6 @@
 {
  "schema": "fpl-prematch-relay/2",
- "updated_utc": "2026-12-20T13:13:20Z",
+ "updated_utc": "2026-12-20T15:14:30Z",
  "note": "云端赛前窗口代抓快照清单。active=false 仅留档供审计，ingest 会跳过；严禁把窗口外快照标 active=true 上线。",
  "snapshots": [
   {
@@ -425,7 +425,7 @@
    "active": false,
    "purpose": "赛前窗口代抓（距开赛 82.7 分，落在 45–110 分窗口内；考文垂-阿斯顿维拉 00:30 北京，本机夜间关机时段由云端代抓）",
    "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/2026-12-13T15:07:26Z.tsv",
-   "url_note": "本次 main 分支 raw 实测已同步：HTTP 200、24318 B、sha256_16=e5b68d2d2c5f2cc7，与本地 TSV 逐字节 cmp 一致；url 仍固定指向不可变 commit 25bcd1a3 的 raw，避免 CDN 缓存回退",
+   "url_note": "本次 main 分支 raw 实测已同步：HTTP 200、24318 B、sha256_16=e5b68d2d2c5f2cc7，与本地 TSV 逐字节一致；url 仍固定指向不可变 commit 25bcd1a3 的 raw，避免 CDN 缓存回退",
    "retired_utc": "2026-12-13T18:10:00Z",
    "retired_reason": "fixture 143 考文垂-阿斯顿维拉已于 2026-12-13T16:30Z 开赛，且已有更临近开赛的新快照 2026-12-13T18:07:49Z（fixture 144，m2k 52.1）；本条转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -472,7 +472,7 @@
    "purpose": "赛前窗口代抓（距开赛 106.3 分，落在 45–110 分窗口内；赫尔城-热刺 04:00 北京，本机夜间关机时段由云端代抓）",
    "source_gz_sha256": "611ef58dd890b3627688963ce7787ae19fc3ddb63eb59baea031994ca6a7c8dc",
    "source_gz_bytes": 182357,
-   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致",
+   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节一致",
    "retired_utc": "2026-12-14T19:12:00Z",
    "retired_reason": "同一 fixture 146 Hull City-Spurs 已有更临近开赛的新快照 2026-12-14T19:08:32Z（m2k 51.5），本条转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -496,7 +496,7 @@
    "purpose": "赛前窗口代抓（距开赛 51.5 分，落在 45–110 分窗口内；赫尔城-热刺 04:00 北京，本机夜间关机时段由云端代抓；同比赛第二抓，比 18:13:35Z 那版更临场）",
    "source_gz_sha256": "9e4c1a8153002bef9fabe6e49015d4fedd5c6b7383daa5edfddb09beebbb4357",
    "source_gz_bytes": 182304,
-   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节 cmp 一致；本版与 18:13:35Z 版内容逐字节相同（伤停无变化），仍按新快照独立留档",
+   "url_note": "main 分支 raw 实测 HTTP 200、24452 B、sha256_16=0a0dcfcb0db6c9d2，与本地紧凑 TSV 逐字节一致；本版与 18:13:35Z 版内容逐字节相同（伤停无变化），仍按新快照独立留档",
    "retired_utc": "2026-12-19T11:12:30Z",
    "retired_reason": "fixture 146 Hull City-Spurs 已于 2026-12-14T20:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -521,7 +521,7 @@
    "source_gz_sha256": "1b05aed12b10e7415c8d6ce2e88c0eb056d2f54ff94f34ef598cc3a96fe22e0a",
    "source_gz_bytes": 185466,
    "url_main": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/20261219T110717Z.tsv",
-   "url_note": "main 分支 raw 写入后实测仍返 24795 B 旧缓存（HTTP 200，sha256_16=fce45186565df652，为首版缺末尾换行），故 url 指向不可变 commit 6d2ef91d 的 raw；实测 24796 B、sha256_16=748b5e8cb2e63f27，与本地 TSV 逐字节 cmp 一致",
+   "url_note": "main 分支 raw 写入后实测仍返 24795 B 旧缓存（HTTP 200，sha256_16=fce45186565df652，为首版缺末尾换行），故 url 指向不可变 commit 6d2ef91d 的 raw；实测 24796 B、sha256_16=748b5e8cb2e63f27，与本地 TSV 逐字节一致",
    "retired_utc": "2026-12-19T14:08:40Z",
    "retired_reason": "fixture 153 Brentford-Newcastle 已于 2026-12-19T12:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -562,7 +562,7 @@
    "source_gz_sha256": "d622a54eb3916cfc5e2550cb455d0aeae5cd79fa831f790d03a36d779c39901f",
    "source_gz_bytes": 181074,
    "url_commit": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/aa6e77eb9165234ce1fee2f9bb8a10a1d30e4ce8/prematch/20261219T140710Z.tsv",
-   "url_note": "main 分支 raw 实测 HTTP 200、24744 B、sha256_16=7e12853f9ca3764b，与本地紧凑 TSV 逐字节 cmp 一致（写入 commit aa6e77eb，blob 67ca97b62bac0542e8e8e65cef4aa39b61fc03b8，size 24744）；另留不可变 commit 固定 raw 备查",
+   "url_note": "main 分支 raw 实测 HTTP 200、24744 B、sha256_16=7e12853f9ca3764b，与本地紧凑 TSV 逐字节一致（写入 commit aa6e77eb，blob 67ca97b62bac0542e8e8e65cef4aa39b61fc03b8，size 24744）；另留不可变 commit 固定 raw 备查",
    "retired_utc": "2026-12-19T16:07:31Z",
    "retired_reason": "fixture 152/156/158 均已于 2026-12-19T15:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -587,7 +587,7 @@
    "source_gz_sha256": "824985f0e0d73bb3fb34cf67cd169f530a0ff9b6f0d8724ea488a3e741f654c8",
    "source_gz_bytes": 181385,
    "url_commit": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/a505a257fd0866f61621a5cd9b6432c438800b1d/prematch/20261219T160731Z.tsv",
-   "url_note": "main 分支 raw 实测 HTTP 200、24824 B、sha256_16=b81f4798ad536b74，与本地紧凑 TSV 逐字节 cmp 一致（写入 commit a505a257，blob 33f2ec7d827077d66b24719c3054549c07b36a40，size 24824）；另留不可变 commit 固定 raw 备查",
+   "url_note": "main 分支 raw 实测 HTTP 200、24824 B、sha256_16=b81f4798ad536b74，与本地紧凑 TSV 逐字节一致（写入 commit a505a257，blob 33f2ec7d827077d66b24719c3054549c07b36a40，size 24824）；另留不可变 commit 固定 raw 备查",
    "retired_utc": "2026-12-20T13:10:08Z",
    "retired_reason": "fixture 157 Liverpool-Spurs 已于 2026-12-19T17:30Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
   },
@@ -623,12 +623,37 @@
      "m2k": 52.2
     }
    ],
-   "active": true,
+   "active": false,
    "purpose": "赛前窗口代抓（3 场均距开赛 52.2 分，落在 45–110 分窗口内；布莱顿-伊普斯维奇 / 诺丁汉森林-埃弗顿 / 桑德兰-水晶宫 22:00 北京）",
    "source_gz_sha256": "e53317dd8a76851eacb82317ee590557d826b1a2ce271a4d45b75f35730bac05",
    "source_gz_bytes": 182764,
    "url_commit": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/060cac74d9374db18c451a995c56a56de1916ac2/prematch/20261220T131008Z.tsv",
-   "url_note": "main 分支 raw 实测 HTTP 200、24863 B、sha256_16=77c78846fa2daec0，与本地紧凑 TSV 逐字节 cmp 一致（写入 commit 060cac74，blob 079a3cf9b60e52efa509e84262981b484059377d，size 24863）；另留不可变 commit 固定 raw 备查"
+   "url_note": "main 分支 raw 实测 HTTP 200、24863 B、sha256_16=77c78846fa2daec0，与本地紧凑 TSV 逐字节一致（写入 commit 060cac74，blob 079a3cf9b60e52efa509e84262981b484059377d，size 24863）；另留不可变 commit 固定 raw 备查",
+   "retired_utc": "2026-12-20T15:07:18Z",
+   "retired_reason": "fixture 154/159/160 均已于 2026-12-20T14:00Z 开赛，赛前预测价值归零；转留档（active=false），ingest 跳过；记录未删除"
+  },
+  {
+   "utc": "2026-12-20T15:07:18Z",
+   "url": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/main/prematch/20261220T150718Z.tsv",
+   "sha256": "f75a2f13e8158a3fbe776e235ca15dd5eaa3152f9ee67133baffb40517280e7b",
+   "bytes": 24963,
+   "elements": 683,
+   "fixtures": [
+    {
+     "fixture_id": 151,
+     "home": "Arsenal",
+     "away": "Man Utd",
+     "ko_utc": "2026-12-20T16:30:00Z",
+     "ko_bj": "2026-12-21 00:30",
+     "m2k": 82.7
+    }
+   ],
+   "active": true,
+   "purpose": "赛前窗口代抓（距开赛 82.7 分，落在 45–110 分窗口内；阿森纳-曼联 00:30 北京，本机夜间关机时段由云端代抓）",
+   "source_gz_sha256": "9925e1ecc1f5df7219b4f351c7261ebe0ef31634c4f35172469f236dbdda5bba",
+   "source_gz_bytes": 183495,
+   "url_commit": "https://raw.githubusercontent.com/chenjian25/fpl-prematch-relay/702c2ec44a8eaec3572b7ff66ce6448d4d7cc389/prematch/20261220T150718Z.tsv",
+   "url_note": "main 分支 raw 实测 HTTP 200、24963 B、sha256_16=f75a2f13e8158a3f，与本地紧凑 TSV 逐字节一致（写入 commit 702c2ec4，blob 0ad11a469a35977fe9511a58b8a28c9816d65762，size 24963；首版 845a7ded 因 Al-Hamadi 文案 2 字节差异已由 702c2ec4 修正）；另留不可变 commit 固定 raw 备查"
   }
  ]
 }
