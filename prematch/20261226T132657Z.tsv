@@ -666,7 +666,7 @@ id	web_name	team	status	cop_tr	cop_nr	news
 541	Meunier	SUN	a	100	100	
 542	E.Le Fée	SUN	d	50	50	Knee injury - 50% chance of playing
 543	Diarra	SUN	a	100	100	
-544	Xhaka	SUN	u	0	0	Calf injury - Unknown return date
+544	Xhaka	SUN	i	0	0	Calf injury - Unknown return date
 545	Sadiki	SUN	a	100	100	
 546	Adingra	SUN	u	0	0	Has joined Ajax on loan for the rest of the season
 547	Mundle	SUN	i	0	0	Knee injury - Expected back 2 Jan
@@ -684,4 +684,4 @@ id	web_name	team	status	cop_tr	cop_nr	news
 673	Browne	SUN	i	0	0	Ankle injury - Unknown return date
 675	Proctor	SUN	a			
 677	Jones	SUN	a			
-685	Whittaker	SUN	a	100	100	
+685	Whittaker	SUN	a			
