@@ -474,7 +474,7 @@ id	web_name	team	status	cop_tr	cop_nr	news
 627	Barcola	LIV	a	100	100	
 678	Chambers	LIV	a			
 682	Ndiaye	LIV	a			
-157	Enzo	MCI	a			
+155	Enzo	MCI	a			
 237	Ndiaye	MCI	a			
 384	Donnarumma	MCI	a			
 386	Bettinelli	MCI	a			
@@ -662,11 +662,11 @@ id	web_name	team	status	cop_tr	cop_nr	news
 537	Seelt	SUN	u	0	0	Has joined Swansea City on loan for the rest of the season
 538	Hjelde	SUN	u	0	0	Has joined KV Mechelen on loan for the rest of the season
 539	O'Nien	SUN	a			
-540	Masuaku	SUN	u	0	0	Has joined Konyaspor on loan for the rest of the season
+540	Masuaku	SUN	u	0	0	Has joined Konyaspor permanently
 541	Meunier	SUN	a	100	100	
 542	E.Le Fée	SUN	d	50	50	Knee injury - 50% chance of playing
 543	Diarra	SUN	a	100	100	
-544	Xhaka	SUN	i	0	0	Calf injury - Unknown return date
+544	Xhaka	SUN	u	0	0	Calf injury - Unknown return date
 545	Sadiki	SUN	a	100	100	
 546	Adingra	SUN	u	0	0	Has joined Ajax on loan for the rest of the season
 547	Mundle	SUN	i	0	0	Knee injury - Expected back 2 Jan
